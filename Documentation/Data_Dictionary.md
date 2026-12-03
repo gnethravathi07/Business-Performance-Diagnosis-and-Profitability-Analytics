@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 🗂️ Data Dictionary
 
 ### Business Performance Diagnosis & Profitability Analytics
