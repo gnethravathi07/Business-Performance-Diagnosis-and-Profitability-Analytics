@@ -566,7 +566,6 @@ source records are changed; verify the refresh behavior in Excel.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
 ### ⚙️ Reliable Business Intelligence Starts with a Clear Methodology
 
 **Data Understanding • Preparation • Analysis • Validation •
