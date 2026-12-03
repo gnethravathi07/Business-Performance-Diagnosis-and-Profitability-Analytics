@@ -159,7 +159,7 @@ Python was used to understand, prepare, validate, and investigate the business d
 
 **Step 4 — Feature Engineering**
 
-- Prepared additional analytical attributes.
+- Prepared additional analytical attributes. 
 - Created useful date-related fields.
 - Prepared business measures and segmentation fields.
 - Organized data for revenue, profitability, and operational analysis.
