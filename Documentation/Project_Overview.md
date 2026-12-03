@@ -373,7 +373,7 @@ company.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 ### 🌟 From Raw Business Data to Meaningful Business Insights
 
 **Business Intelligence • Sales Analytics • Profitability Analysis •
