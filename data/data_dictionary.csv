@@ -1,0 +1,9 @@
+Table,Description
+fact_sales,Transaction-level sales/order facts
+dim_customers,Customer attributes and segmentation
+dim_products,"Product hierarchy, pricing and standard cost"
+dim_regions,Geographic hierarchy
+dim_salespersons,Sales representative attributes
+fact_targets,Monthly revenue and profit targets by region
+fact_returns,"Returned orders, reasons and refund values"
+dim_date,Calendar/date dimension

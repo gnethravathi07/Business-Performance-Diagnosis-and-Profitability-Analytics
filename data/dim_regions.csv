@@ -1,0 +1,13 @@
+Region_ID,Region,State,City
+R01,South,Karnataka,Bengaluru
+R02,South,Tamil Nadu,Chennai
+R03,South,Telangana,Hyderabad
+R04,West,Maharashtra,Mumbai
+R05,West,Gujarat,Ahmedabad
+R06,North,Delhi,New Delhi
+R07,North,Uttar Pradesh,Noida
+R08,North,Haryana,Gurugram
+R09,East,West Bengal,Kolkata
+R10,East,Odisha,Bhubaneswar
+R11,Central,Madhya Pradesh,Indore
+R12,West,Maharashtra,Pune

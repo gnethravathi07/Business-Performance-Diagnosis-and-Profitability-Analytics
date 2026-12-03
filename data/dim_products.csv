@@ -1,0 +1,401 @@
+Product_ID,Category,Subcategory,Brand,Product_Name,List_Price,Unit_Cost
+P0001,Technology,Laptops,Orbit,Nexa Laptops 1,20645.44,13091.45
+P0002,Technology,Laptops,Prime,Crest Laptops 2,27484.6,14964.98
+P0003,Technology,Laptops,Prime,Nova Laptops 3,19065.87,13810.87
+P0004,Technology,Laptops,Nova,Crest Laptops 4,12261.96,7558.36
+P0005,Technology,Laptops,Prime,Orbit Laptops 5,18542.87,13608.95
+P0006,Technology,Laptops,Crest,Aster Laptops 6,12227.53,8121.43
+P0007,Technology,Laptops,Nova,Nexa Laptops 7,26727.0,18287.49
+P0008,Technology,Laptops,Orbit,Crest Laptops 8,13249.42,10233.61
+P0009,Technology,Laptops,Vertex,Orbit Laptops 9,14844.42,8470.32
+P0010,Technology,Laptops,Zenith,Zenith Laptops 10,21217.4,11884.19
+P0011,Technology,Laptops,Orbit,Vertex Laptops 11,47186.75,36407.06
+P0012,Technology,Laptops,Nexa,Nova Laptops 12,12480.58,8013.59
+P0013,Technology,Laptops,Vertex,Nova Laptops 13,17100.29,11007.17
+P0014,Technology,Laptops,Nova,Nexa Laptops 14,24122.34,15285.35
+P0015,Technology,Laptops,Nexa,Nexa Laptops 15,10626.32,6388.71
+P0016,Technology,Laptops,Crest,Vertex Laptops 16,19982.25,12403.87
+P0017,Technology,Laptops,Nexa,Nova Laptops 17,26642.69,14822.28
+P0018,Technology,Laptops,Nexa,Zenith Laptops 18,18555.8,13445.54
+P0019,Technology,Laptops,Prime,Orbit Laptops 19,9343.23,6755.06
+P0020,Technology,Laptops,Nova,Aster Laptops 20,13502.53,7512.1
+P0021,Technology,Laptops,Nexa,Prime Laptops 21,12191.61,7832.93
+P0022,Technology,Laptops,Prime,Prime Laptops 22,15481.93,10605.54
+P0023,Technology,Laptops,Prime,Aster Laptops 23,24789.59,14849.63
+P0024,Technology,Laptops,Vertex,Orbit Laptops 24,14618.87,8417.43
+P0025,Technology,Laptops,Nexa,Aster Laptops 25,10138.22,5888.52
+P0026,Technology,Phones,Orbit,Zenith Phones 26,22513.03,13425.29
+P0027,Technology,Phones,Crest,Zenith Phones 27,14851.61,10749.8
+P0028,Technology,Phones,Vertex,Nova Phones 28,15660.88,11458.21
+P0029,Technology,Phones,Nexa,Zenith Phones 29,15286.92,8307.1
+P0030,Technology,Phones,Crest,Prime Phones 30,22410.05,12592.89
+P0031,Technology,Phones,Orbit,Orbit Phones 31,22347.35,15666.46
+P0032,Technology,Phones,Zenith,Zenith Phones 32,17219.69,10304.14
+P0033,Technology,Phones,Vertex,Aster Phones 33,8423.89,4572.39
+P0034,Technology,Phones,Orbit,Zenith Phones 34,11491.54,8690.26
+P0035,Technology,Phones,Vertex,Nexa Phones 35,15183.34,11721.32
+P0036,Technology,Phones,Zenith,Vertex Phones 36,25084.59,15974.72
+P0037,Technology,Phones,Nova,Orbit Phones 37,11738.36,8858.67
+P0038,Technology,Phones,Nexa,Prime Phones 38,8273.66,4960.46
+P0039,Technology,Phones,Aster,Nexa Phones 39,13777.05,10232.49
+P0040,Technology,Phones,Vertex,Zenith Phones 40,14183.79,8969.04
+P0041,Technology,Phones,Zenith,Aster Phones 41,37009.41,25498.01
+P0042,Technology,Phones,Nova,Orbit Phones 42,19512.31,10357.52
+P0043,Technology,Phones,Zenith,Aster Phones 43,26210.81,14614.53
+P0044,Technology,Phones,Vertex,Crest Phones 44,10542.64,5949.78
+P0045,Technology,Phones,Prime,Prime Phones 45,15103.97,9216.23
+P0046,Technology,Phones,Orbit,Orbit Phones 46,16287.07,12528.43
+P0047,Technology,Phones,Vertex,Orbit Phones 47,20727.33,11224.05
+P0048,Technology,Phones,Nova,Prime Phones 48,66793.77,51019.41
+P0049,Technology,Phones,Crest,Vertex Phones 49,6896.06,4064.63
+P0050,Technology,Phones,Vertex,Aster Phones 50,14931.32,9468.2
+P0051,Technology,Accessories,Prime,Nova Accessories 51,29080.36,21897.56
+P0052,Technology,Accessories,Zenith,Zenith Accessories 52,11294.63,6192.05
+P0053,Technology,Accessories,Crest,Nexa Accessories 53,17569.59,12457.17
+P0054,Technology,Accessories,Crest,Nova Accessories 54,28011.2,21237.06
+P0055,Technology,Accessories,Prime,Vertex Accessories 55,11658.89,7744.55
+P0056,Technology,Accessories,Crest,Vertex Accessories 56,12437.89,9081.47
+P0057,Technology,Accessories,Prime,Prime Accessories 57,27373.62,16304.79
+P0058,Technology,Accessories,Nova,Nova Accessories 58,17672.83,13490.93
+P0059,Technology,Accessories,Crest,Crest Accessories 59,14667.43,9286.32
+P0060,Technology,Accessories,Nexa,Crest Accessories 60,19453.68,13902.34
+P0061,Technology,Accessories,Orbit,Vertex Accessories 61,17064.23,11175.42
+P0062,Technology,Accessories,Orbit,Vertex Accessories 62,19867.67,13749.06
+P0063,Technology,Accessories,Orbit,Vertex Accessories 63,21830.59,15590.65
+P0064,Technology,Accessories,Aster,Aster Accessories 64,10374.6,6044.79
+P0065,Technology,Accessories,Zenith,Nova Accessories 65,39096.05,21888.08
+P0066,Technology,Accessories,Aster,Nova Accessories 66,34744.51,25967.56
+P0067,Technology,Accessories,Vertex,Crest Accessories 67,12034.1,8690.13
+P0068,Technology,Accessories,Crest,Aster Accessories 68,17958.56,10010.34
+P0069,Technology,Accessories,Aster,Zenith Accessories 69,33910.97,18795.96
+P0070,Technology,Accessories,Crest,Zenith Accessories 70,7154.88,4662.45
+P0071,Technology,Accessories,Nexa,Nexa Accessories 71,10401.04,5948.79
+P0072,Technology,Accessories,Nexa,Nova Accessories 72,27181.26,19356.75
+P0073,Technology,Accessories,Nova,Orbit Accessories 73,14476.05,8660.25
+P0074,Technology,Accessories,Prime,Vertex Accessories 74,22931.78,17622.2
+P0075,Technology,Accessories,Prime,Prime Accessories 75,13160.21,6928.37
+P0076,Technology,Monitors,Zenith,Nova Monitors 76,19488.6,10670.66
+P0077,Technology,Monitors,Nova,Prime Monitors 77,19946.92,15383.47
+P0078,Technology,Monitors,Orbit,Orbit Monitors 78,12260.86,8939.81
+P0079,Technology,Monitors,Zenith,Aster Monitors 79,13798.41,7239.16
+P0080,Technology,Monitors,Orbit,Nova Monitors 80,12965.4,9428.08
+P0081,Technology,Monitors,Crest,Nexa Monitors 81,16729.47,11335.29
+P0082,Technology,Monitors,Aster,Vertex Monitors 82,48683.52,30537.64
+P0083,Technology,Monitors,Crest,Nexa Monitors 83,29847.74,20580.08
+P0084,Technology,Monitors,Vertex,Nova Monitors 84,9301.74,5436.29
+P0085,Technology,Monitors,Crest,Aster Monitors 85,10988.16,8046.72
+P0086,Technology,Monitors,Vertex,Nova Monitors 86,10624.54,7166.81
+P0087,Technology,Monitors,Crest,Nova Monitors 87,39184.67,23537.72
+P0088,Technology,Monitors,Nova,Vertex Monitors 88,25538.16,14378.96
+P0089,Technology,Monitors,Prime,Aster Monitors 89,16948.03,9321.88
+P0090,Technology,Monitors,Nexa,Aster Monitors 90,15966.57,9027.61
+P0091,Technology,Monitors,Nexa,Orbit Monitors 91,22254.94,15511.38
+P0092,Technology,Monitors,Zenith,Crest Monitors 92,21087.11,13731.44
+P0093,Technology,Monitors,Orbit,Nova Monitors 93,13009.38,6911.93
+P0094,Technology,Monitors,Zenith,Prime Monitors 94,63861.04,37348.54
+P0095,Technology,Monitors,Aster,Vertex Monitors 95,21413.1,11409.03
+P0096,Technology,Monitors,Aster,Nexa Monitors 96,20244.69,11062.4
+P0097,Technology,Monitors,Zenith,Aster Monitors 97,20259.2,15406.29
+P0098,Technology,Monitors,Nova,Crest Monitors 98,27322.73,20620.19
+P0099,Technology,Monitors,Zenith,Zenith Monitors 99,14558.65,10521.01
+P0100,Technology,Monitors,Nexa,Prime Monitors 100,15782.39,8758.97
+P0101,Office Supplies,Paper,Nexa,Orbit Paper 101,963.96,716.19
+P0102,Office Supplies,Paper,Nova,Vertex Paper 102,809.01,555.21
+P0103,Office Supplies,Paper,Nova,Orbit Paper 103,761.3,490.47
+P0104,Office Supplies,Paper,Prime,Vertex Paper 104,1958.05,1205.28
+P0105,Office Supplies,Paper,Nova,Zenith Paper 105,776.32,480.28
+P0106,Office Supplies,Paper,Zenith,Crest Paper 106,774.25,593.62
+P0107,Office Supplies,Paper,Orbit,Prime Paper 107,1962.42,1188.0
+P0108,Office Supplies,Paper,Nova,Nexa Paper 108,1972.71,1360.52
+P0109,Office Supplies,Paper,Aster,Vertex Paper 109,787.56,539.13
+P0110,Office Supplies,Paper,Prime,Zenith Paper 110,1404.88,804.47
+P0111,Office Supplies,Paper,Zenith,Aster Paper 111,826.01,561.47
+P0112,Office Supplies,Paper,Prime,Crest Paper 112,2042.0,1106.7
+P0113,Office Supplies,Paper,Nova,Nexa Paper 113,873.29,671.83
+P0114,Office Supplies,Paper,Crest,Nexa Paper 114,1776.58,1285.32
+P0115,Office Supplies,Paper,Zenith,Prime Paper 115,570.33,334.14
+P0116,Office Supplies,Paper,Nova,Nova Paper 116,665.4,452.61
+P0117,Office Supplies,Paper,Orbit,Orbit Paper 117,1513.66,1012.38
+P0118,Office Supplies,Paper,Crest,Nexa Paper 118,1032.11,741.69
+P0119,Office Supplies,Paper,Nova,Crest Paper 119,1862.53,1258.87
+P0120,Office Supplies,Paper,Zenith,Aster Paper 120,1174.15,646.31
+P0121,Office Supplies,Paper,Crest,Nexa Paper 121,1062.26,667.99
+P0122,Office Supplies,Paper,Zenith,Crest Paper 122,1298.01,787.56
+P0123,Office Supplies,Paper,Nexa,Vertex Paper 123,1000.12,590.41
+P0124,Office Supplies,Paper,Crest,Nova Paper 124,842.19,472.45
+P0125,Office Supplies,Paper,Zenith,Orbit Paper 125,1411.37,894.6
+P0126,Office Supplies,Storage,Crest,Crest Storage 126,1752.94,1163.56
+P0127,Office Supplies,Storage,Nova,Orbit Storage 127,985.78,635.47
+P0128,Office Supplies,Storage,Nexa,Crest Storage 128,1636.68,1156.51
+P0129,Office Supplies,Storage,Crest,Zenith Storage 129,1154.87,855.92
+P0130,Office Supplies,Storage,Aster,Zenith Storage 130,365.33,245.85
+P0131,Office Supplies,Storage,Zenith,Nexa Storage 131,944.77,602.88
+P0132,Office Supplies,Storage,Vertex,Orbit Storage 132,512.42,327.55
+P0133,Office Supplies,Storage,Zenith,Nexa Storage 133,1096.89,832.31
+P0134,Office Supplies,Storage,Aster,Crest Storage 134,476.59,371.37
+P0135,Office Supplies,Storage,Aster,Aster Storage 135,727.85,536.86
+P0136,Office Supplies,Storage,Zenith,Crest Storage 136,957.77,520.56
+P0137,Office Supplies,Storage,Orbit,Nova Storage 137,1142.44,665.6
+P0138,Office Supplies,Storage,Aster,Crest Storage 138,983.33,562.01
+P0139,Office Supplies,Storage,Aster,Aster Storage 139,1137.88,602.4
+P0140,Office Supplies,Storage,Crest,Nexa Storage 140,1307.25,885.71
+P0141,Office Supplies,Storage,Nova,Aster Storage 141,461.93,342.22
+P0142,Office Supplies,Storage,Aster,Nexa Storage 142,1260.97,959.88
+P0143,Office Supplies,Storage,Orbit,Aster Storage 143,1469.3,1084.16
+P0144,Office Supplies,Storage,Zenith,Prime Storage 144,636.6,351.71
+P0145,Office Supplies,Storage,Aster,Nexa Storage 145,1654.92,1131.64
+P0146,Office Supplies,Storage,Aster,Nova Storage 146,688.77,489.72
+P0147,Office Supplies,Storage,Prime,Crest Storage 147,766.08,539.76
+P0148,Office Supplies,Storage,Aster,Prime Storage 148,483.19,258.11
+P0149,Office Supplies,Storage,Orbit,Zenith Storage 149,1114.33,835.61
+P0150,Office Supplies,Storage,Nexa,Nova Storage 150,1366.66,743.25
+P0151,Office Supplies,Binders,Prime,Nexa Binders 151,556.13,355.49
+P0152,Office Supplies,Binders,Orbit,Nova Binders 152,826.53,552.81
+P0153,Office Supplies,Binders,Orbit,Prime Binders 153,1630.58,975.66
+P0154,Office Supplies,Binders,Orbit,Crest Binders 154,1454.83,1002.09
+P0155,Office Supplies,Binders,Zenith,Orbit Binders 155,1069.47,697.48
+P0156,Office Supplies,Binders,Crest,Nova Binders 156,2165.38,1193.12
+P0157,Office Supplies,Binders,Prime,Orbit Binders 157,967.27,579.61
+P0158,Office Supplies,Binders,Crest,Orbit Binders 158,1045.53,716.19
+P0159,Office Supplies,Binders,Crest,Prime Binders 159,618.55,356.65
+P0160,Office Supplies,Binders,Vertex,Orbit Binders 160,544.34,288.16
+P0161,Office Supplies,Binders,Aster,Prime Binders 161,2151.99,1245.26
+P0162,Office Supplies,Binders,Prime,Zenith Binders 162,1052.44,739.36
+P0163,Office Supplies,Binders,Nova,Nexa Binders 163,978.28,589.14
+P0164,Office Supplies,Binders,Prime,Zenith Binders 164,1452.63,918.31
+P0165,Office Supplies,Binders,Nexa,Zenith Binders 165,2896.76,1892.49
+P0166,Office Supplies,Binders,Nexa,Prime Binders 166,937.84,712.27
+P0167,Office Supplies,Binders,Nova,Vertex Binders 167,833.56,606.8
+P0168,Office Supplies,Binders,Aster,Aster Binders 168,613.51,397.85
+P0169,Office Supplies,Binders,Nexa,Aster Binders 169,1214.28,897.25
+P0170,Office Supplies,Binders,Orbit,Nova Binders 170,791.23,480.18
+P0171,Office Supplies,Binders,Crest,Aster Binders 171,1371.13,977.75
+P0172,Office Supplies,Binders,Orbit,Vertex Binders 172,367.43,272.89
+P0173,Office Supplies,Binders,Zenith,Aster Binders 173,1346.45,910.49
+P0174,Office Supplies,Binders,Aster,Crest Binders 174,237.07,182.35
+P0175,Office Supplies,Binders,Nexa,Zenith Binders 175,1094.54,657.65
+P0176,Office Supplies,Writing,Crest,Zenith Writing 176,445.84,276.79
+P0177,Office Supplies,Writing,Nexa,Prime Writing 177,865.8,497.28
+P0178,Office Supplies,Writing,Orbit,Nexa Writing 178,1215.78,684.65
+P0179,Office Supplies,Writing,Nova,Nexa Writing 179,1873.22,1244.85
+P0180,Office Supplies,Writing,Prime,Orbit Writing 180,1641.72,914.13
+P0181,Office Supplies,Writing,Nexa,Nexa Writing 181,737.49,398.84
+P0182,Office Supplies,Writing,Crest,Nova Writing 182,1010.9,649.02
+P0183,Office Supplies,Writing,Crest,Aster Writing 183,589.27,445.4
+P0184,Office Supplies,Writing,Nova,Orbit Writing 184,444.88,265.12
+P0185,Office Supplies,Writing,Aster,Aster Writing 185,1508.56,977.93
+P0186,Office Supplies,Writing,Nexa,Zenith Writing 186,421.36,311.53
+P0187,Office Supplies,Writing,Nexa,Nexa Writing 187,830.26,576.41
+P0188,Office Supplies,Writing,Zenith,Prime Writing 188,986.26,606.86
+P0189,Office Supplies,Writing,Vertex,Orbit Writing 189,1212.69,896.86
+P0190,Office Supplies,Writing,Vertex,Prime Writing 190,1028.42,762.6
+P0191,Office Supplies,Writing,Aster,Nexa Writing 191,783.84,527.25
+P0192,Office Supplies,Writing,Nexa,Prime Writing 192,514.08,333.99
+P0193,Office Supplies,Writing,Crest,Crest Writing 193,603.31,376.24
+P0194,Office Supplies,Writing,Aster,Vertex Writing 194,920.95,521.4
+P0195,Office Supplies,Writing,Prime,Crest Writing 195,1255.3,660.86
+P0196,Office Supplies,Writing,Nova,Prime Writing 196,1151.92,691.1
+P0197,Office Supplies,Writing,Nova,Zenith Writing 197,872.88,516.99
+P0198,Office Supplies,Writing,Nexa,Prime Writing 198,980.27,759.97
+P0199,Office Supplies,Writing,Zenith,Crest Writing 199,1578.09,1133.03
+P0200,Office Supplies,Writing,Prime,Nexa Writing 200,304.27,234.42
+P0201,Furniture,Chairs,Prime,Zenith Chairs 201,4320.84,2375.02
+P0202,Furniture,Chairs,Crest,Zenith Chairs 202,4122.39,2736.47
+P0203,Furniture,Chairs,Nova,Vertex Chairs 203,14453.15,11215.5
+P0204,Furniture,Chairs,Zenith,Vertex Chairs 204,15886.9,11359.07
+P0205,Furniture,Chairs,Prime,Nexa Chairs 205,3328.82,1766.43
+P0206,Furniture,Chairs,Nexa,Orbit Chairs 206,5538.07,4298.87
+P0207,Furniture,Chairs,Aster,Nexa Chairs 207,3149.29,1974.64
+P0208,Furniture,Chairs,Prime,Nexa Chairs 208,12421.28,8252.95
+P0209,Furniture,Chairs,Nova,Aster Chairs 209,8930.03,6553.5
+P0210,Furniture,Chairs,Vertex,Aster Chairs 210,3278.52,1746.34
+P0211,Furniture,Chairs,Zenith,Nexa Chairs 211,7781.77,5489.63
+P0212,Furniture,Chairs,Orbit,Nexa Chairs 212,4869.25,3468.13
+P0213,Furniture,Chairs,Aster,Prime Chairs 213,7804.11,4534.03
+P0214,Furniture,Chairs,Crest,Prime Chairs 214,5740.9,2991.99
+P0215,Furniture,Chairs,Nexa,Orbit Chairs 215,5296.58,2794.99
+P0216,Furniture,Chairs,Vertex,Nova Chairs 216,5816.35,4040.15
+P0217,Furniture,Chairs,Nexa,Nexa Chairs 217,2363.54,1442.91
+P0218,Furniture,Chairs,Orbit,Orbit Chairs 218,5833.04,3928.45
+P0219,Furniture,Chairs,Nexa,Nova Chairs 219,6154.05,4618.65
+P0220,Furniture,Chairs,Orbit,Zenith Chairs 220,9085.8,5532.35
+P0221,Furniture,Chairs,Zenith,Vertex Chairs 221,9588.35,7475.78
+P0222,Furniture,Chairs,Aster,Prime Chairs 222,6014.14,3341.3
+P0223,Furniture,Chairs,Orbit,Crest Chairs 223,3212.69,1998.34
+P0224,Furniture,Chairs,Aster,Vertex Chairs 224,16077.67,8922.07
+P0225,Furniture,Chairs,Prime,Aster Chairs 225,4259.82,2438.81
+P0226,Furniture,Tables,Crest,Vertex Tables 226,4734.32,3242.92
+P0227,Furniture,Tables,Crest,Nexa Tables 227,6050.88,4655.51
+P0228,Furniture,Tables,Vertex,Crest Tables 228,4663.75,2770.18
+P0229,Furniture,Tables,Crest,Crest Tables 229,3249.06,1964.35
+P0230,Furniture,Tables,Nova,Prime Tables 230,5532.76,3944.87
+P0231,Furniture,Tables,Nexa,Nova Tables 231,7912.76,4730.56
+P0232,Furniture,Tables,Vertex,Nexa Tables 232,10196.29,5714.15
+P0233,Furniture,Tables,Vertex,Nexa Tables 233,8324.53,5544.03
+P0234,Furniture,Tables,Nexa,Orbit Tables 234,6493.44,4116.71
+P0235,Furniture,Tables,Vertex,Nexa Tables 235,12294.92,8549.83
+P0236,Furniture,Tables,Orbit,Nova Tables 236,5587.49,4049.66
+P0237,Furniture,Tables,Orbit,Zenith Tables 237,9991.86,5460.48
+P0238,Furniture,Tables,Crest,Orbit Tables 238,5782.07,3777.49
+P0239,Furniture,Tables,Zenith,Aster Tables 239,10743.86,8267.84
+P0240,Furniture,Tables,Prime,Aster Tables 240,4922.53,2874.65
+P0241,Furniture,Tables,Nexa,Vertex Tables 241,4637.1,3033.51
+P0242,Furniture,Tables,Zenith,Orbit Tables 242,6269.1,3441.84
+P0243,Furniture,Tables,Orbit,Nova Tables 243,11223.82,7873.84
+P0244,Furniture,Tables,Nova,Orbit Tables 244,9000.29,5602.43
+P0245,Furniture,Tables,Orbit,Nexa Tables 245,6957.14,3820.43
+P0246,Furniture,Tables,Vertex,Orbit Tables 246,6962.04,4540.11
+P0247,Furniture,Tables,Prime,Nexa Tables 247,3463.73,2189.58
+P0248,Furniture,Tables,Nova,Vertex Tables 248,4418.87,2596.93
+P0249,Furniture,Tables,Nexa,Zenith Tables 249,2508.23,1617.22
+P0250,Furniture,Tables,Nova,Crest Tables 250,13510.14,8187.03
+P0251,Furniture,Bookcases,Nexa,Zenith Bookcases 251,4190.57,2681.13
+P0252,Furniture,Bookcases,Vertex,Nova Bookcases 252,7185.99,3825.23
+P0253,Furniture,Bookcases,Crest,Nova Bookcases 253,7933.35,4144.44
+P0254,Furniture,Bookcases,Zenith,Prime Bookcases 254,10065.0,5523.31
+P0255,Furniture,Bookcases,Nova,Prime Bookcases 255,10986.81,7339.14
+P0256,Furniture,Bookcases,Vertex,Nexa Bookcases 256,3031.28,1580.0
+P0257,Furniture,Bookcases,Crest,Nexa Bookcases 257,15718.33,8838.63
+P0258,Furniture,Bookcases,Nova,Crest Bookcases 258,4683.29,2744.92
+P0259,Furniture,Bookcases,Crest,Crest Bookcases 259,4433.24,3000.82
+P0260,Furniture,Bookcases,Nova,Vertex Bookcases 260,11671.29,8536.63
+P0261,Furniture,Bookcases,Vertex,Nova Bookcases 261,9334.73,6312.06
+P0262,Furniture,Bookcases,Nexa,Aster Bookcases 262,9316.87,5614.21
+P0263,Furniture,Bookcases,Orbit,Aster Bookcases 263,8160.18,4978.4
+P0264,Furniture,Bookcases,Nexa,Zenith Bookcases 264,5450.04,3861.61
+P0265,Furniture,Bookcases,Aster,Crest Bookcases 265,15240.53,9181.81
+P0266,Furniture,Bookcases,Nexa,Nova Bookcases 266,12854.47,7105.52
+P0267,Furniture,Bookcases,Nexa,Prime Bookcases 267,4279.55,2417.8
+P0268,Furniture,Bookcases,Crest,Aster Bookcases 268,3895.09,2029.51
+P0269,Furniture,Bookcases,Orbit,Nova Bookcases 269,15718.1,10562.66
+P0270,Furniture,Bookcases,Orbit,Prime Bookcases 270,7829.23,5863.3
+P0271,Furniture,Bookcases,Zenith,Aster Bookcases 271,4300.87,2541.94
+P0272,Furniture,Bookcases,Vertex,Zenith Bookcases 272,3987.91,2379.33
+P0273,Furniture,Bookcases,Aster,Prime Bookcases 273,3132.69,1643.79
+P0274,Furniture,Bookcases,Nexa,Vertex Bookcases 274,11274.69,8424.57
+P0275,Furniture,Bookcases,Prime,Orbit Bookcases 275,4785.74,3177.35
+P0276,Furniture,Furnishings,Nexa,Prime Furnishings 276,8302.74,5884.15
+P0277,Furniture,Furnishings,Nova,Orbit Furnishings 277,6595.63,5116.15
+P0278,Furniture,Furnishings,Aster,Nexa Furnishings 278,7718.84,4038.82
+P0279,Furniture,Furnishings,Crest,Aster Furnishings 279,7843.68,4910.69
+P0280,Furniture,Furnishings,Nova,Zenith Furnishings 280,8053.15,5014.71
+P0281,Furniture,Furnishings,Vertex,Nova Furnishings 281,7915.73,6095.14
+P0282,Furniture,Furnishings,Crest,Crest Furnishings 282,13368.61,9937.36
+P0283,Furniture,Furnishings,Crest,Zenith Furnishings 283,4149.44,2664.56
+P0284,Furniture,Furnishings,Orbit,Prime Furnishings 284,7092.3,4386.97
+P0285,Furniture,Furnishings,Prime,Nexa Furnishings 285,12089.0,8584.34
+P0286,Furniture,Furnishings,Nexa,Crest Furnishings 286,14133.63,7733.92
+P0287,Furniture,Furnishings,Prime,Aster Furnishings 287,4988.37,3629.07
+P0288,Furniture,Furnishings,Orbit,Aster Furnishings 288,13306.84,9492.25
+P0289,Furniture,Furnishings,Nexa,Zenith Furnishings 289,16497.14,10196.18
+P0290,Furniture,Furnishings,Zenith,Vertex Furnishings 290,6712.19,4179.03
+P0291,Furniture,Furnishings,Orbit,Orbit Furnishings 291,29265.06,19638.53
+P0292,Furniture,Furnishings,Prime,Orbit Furnishings 292,10826.09,8262.46
+P0293,Furniture,Furnishings,Vertex,Orbit Furnishings 293,10535.82,6511.91
+P0294,Furniture,Furnishings,Vertex,Zenith Furnishings 294,7044.19,3961.28
+P0295,Furniture,Furnishings,Zenith,Nova Furnishings 295,2927.87,2249.41
+P0296,Furniture,Furnishings,Prime,Crest Furnishings 296,3657.85,2618.7
+P0297,Furniture,Furnishings,Crest,Nova Furnishings 297,5123.47,2933.41
+P0298,Furniture,Furnishings,Orbit,Vertex Furnishings 298,5828.65,3740.76
+P0299,Furniture,Furnishings,Aster,Crest Furnishings 299,7935.92,5120.16
+P0300,Furniture,Furnishings,Crest,Aster Furnishings 300,7201.3,4672.43
+P0301,Appliances,Kitchen,Vertex,Nexa Kitchen 301,5469.59,3263.38
+P0302,Appliances,Kitchen,Aster,Crest Kitchen 302,5431.18,4097.43
+P0303,Appliances,Kitchen,Prime,Aster Kitchen 303,3335.93,2561.26
+P0304,Appliances,Kitchen,Nova,Prime Kitchen 304,6263.63,3752.92
+P0305,Appliances,Kitchen,Zenith,Prime Kitchen 305,1784.22,1320.16
+P0306,Appliances,Kitchen,Aster,Vertex Kitchen 306,4279.22,2409.12
+P0307,Appliances,Kitchen,Vertex,Prime Kitchen 307,4780.1,3544.46
+P0308,Appliances,Kitchen,Nexa,Vertex Kitchen 308,3731.11,2227.36
+P0309,Appliances,Kitchen,Aster,Nexa Kitchen 309,6554.22,4703.33
+P0310,Appliances,Kitchen,Orbit,Aster Kitchen 310,11239.93,8596.3
+P0311,Appliances,Kitchen,Orbit,Vertex Kitchen 311,4969.42,2713.81
+P0312,Appliances,Kitchen,Zenith,Orbit Kitchen 312,3388.67,1920.25
+P0313,Appliances,Kitchen,Crest,Zenith Kitchen 313,7062.22,4122.69
+P0314,Appliances,Kitchen,Zenith,Vertex Kitchen 314,9259.28,6920.29
+P0315,Appliances,Kitchen,Vertex,Nova Kitchen 315,6979.55,4080.14
+P0316,Appliances,Kitchen,Aster,Crest Kitchen 316,4766.87,3643.82
+P0317,Appliances,Kitchen,Vertex,Orbit Kitchen 317,4252.88,2783.9
+P0318,Appliances,Kitchen,Nexa,Orbit Kitchen 318,5095.58,3360.57
+P0319,Appliances,Kitchen,Nova,Crest Kitchen 319,5690.62,3145.05
+P0320,Appliances,Kitchen,Nova,Nova Kitchen 320,9291.84,7134.59
+P0321,Appliances,Kitchen,Nova,Vertex Kitchen 321,7170.99,4116.19
+P0322,Appliances,Kitchen,Nova,Crest Kitchen 322,8397.03,4626.16
+P0323,Appliances,Kitchen,Aster,Orbit Kitchen 323,8195.83,5557.7
+P0324,Appliances,Kitchen,Zenith,Nova Kitchen 324,6264.88,4124.11
+P0325,Appliances,Kitchen,Nexa,Zenith Kitchen 325,1471.06,1077.93
+P0326,Appliances,Cleaning,Nexa,Crest Cleaning 326,2532.46,1417.54
+P0327,Appliances,Cleaning,Crest,Vertex Cleaning 327,3259.77,1737.55
+P0328,Appliances,Cleaning,Aster,Nexa Cleaning 328,4423.51,3016.41
+P0329,Appliances,Cleaning,Nova,Crest Cleaning 329,6608.55,3800.63
+P0330,Appliances,Cleaning,Nexa,Aster Cleaning 330,3503.26,2403.74
+P0331,Appliances,Cleaning,Crest,Aster Cleaning 331,2976.1,1764.93
+P0332,Appliances,Cleaning,Orbit,Nova Cleaning 332,8337.05,4614.96
+P0333,Appliances,Cleaning,Nova,Crest Cleaning 333,5243.38,3262.23
+P0334,Appliances,Cleaning,Zenith,Orbit Cleaning 334,3507.41,2486.08
+P0335,Appliances,Cleaning,Aster,Orbit Cleaning 335,4568.55,3087.98
+P0336,Appliances,Cleaning,Prime,Nova Cleaning 336,6775.17,4126.79
+P0337,Appliances,Cleaning,Prime,Aster Cleaning 337,7658.07,5666.68
+P0338,Appliances,Cleaning,Zenith,Zenith Cleaning 338,2923.63,2198.71
+P0339,Appliances,Cleaning,Nexa,Zenith Cleaning 339,7218.8,4751.18
+P0340,Appliances,Cleaning,Zenith,Vertex Cleaning 340,8137.62,6236.34
+P0341,Appliances,Cleaning,Crest,Prime Cleaning 341,9938.46,6209.71
+P0342,Appliances,Cleaning,Zenith,Crest Cleaning 342,7766.49,5066.26
+P0343,Appliances,Cleaning,Orbit,Vertex Cleaning 343,7968.03,5483.91
+P0344,Appliances,Cleaning,Vertex,Nova Cleaning 344,4564.16,2895.56
+P0345,Appliances,Cleaning,Nova,Zenith Cleaning 345,6409.89,4445.56
+P0346,Appliances,Cleaning,Crest,Vertex Cleaning 346,7729.62,4059.13
+P0347,Appliances,Cleaning,Crest,Nexa Cleaning 347,10525.34,7602.66
+P0348,Appliances,Cleaning,Nova,Nova Cleaning 348,3436.59,2383.76
+P0349,Appliances,Cleaning,Vertex,Vertex Cleaning 349,4862.32,2703.69
+P0350,Appliances,Cleaning,Zenith,Nova Cleaning 350,6408.93,4849.54
+P0351,Appliances,Cooling,Nexa,Crest Cooling 351,7257.31,5097.26
+P0352,Appliances,Cooling,Vertex,Zenith Cooling 352,2061.95,1208.98
+P0353,Appliances,Cooling,Prime,Orbit Cooling 353,8804.28,6812.69
+P0354,Appliances,Cooling,Prime,Orbit Cooling 354,4391.13,2309.91
+P0355,Appliances,Cooling,Vertex,Orbit Cooling 355,5496.55,3730.28
+P0356,Appliances,Cooling,Vertex,Vertex Cooling 356,7903.48,5864.67
+P0357,Appliances,Cooling,Orbit,Zenith Cooling 357,8524.98,5518.68
+P0358,Appliances,Cooling,Orbit,Crest Cooling 358,3902.83,2277.28
+P0359,Appliances,Cooling,Crest,Crest Cooling 359,7021.07,5190.42
+P0360,Appliances,Cooling,Nova,Nexa Cooling 360,3145.45,2260.99
+P0361,Appliances,Cooling,Zenith,Nova Cooling 361,16528.01,10556.07
+P0362,Appliances,Cooling,Vertex,Vertex Cooling 362,5883.65,3502.09
+P0363,Appliances,Cooling,Vertex,Nova Cooling 363,6718.57,4209.83
+P0364,Appliances,Cooling,Prime,Nova Cooling 364,4478.71,3331.03
+P0365,Appliances,Cooling,Orbit,Nexa Cooling 365,5352.88,3251.31
+P0366,Appliances,Cooling,Zenith,Nexa Cooling 366,10538.71,5859.16
+P0367,Appliances,Cooling,Orbit,Crest Cooling 367,3330.66,2069.73
+P0368,Appliances,Cooling,Aster,Orbit Cooling 368,3647.18,2042.53
+P0369,Appliances,Cooling,Vertex,Crest Cooling 369,19470.35,14847.2
+P0370,Appliances,Cooling,Prime,Nexa Cooling 370,6137.62,3411.78
+P0371,Appliances,Cooling,Nova,Zenith Cooling 371,5655.4,4241.89
+P0372,Appliances,Cooling,Prime,Nova Cooling 372,2931.75,2159.11
+P0373,Appliances,Cooling,Nova,Prime Cooling 373,4856.09,3222.35
+P0374,Appliances,Cooling,Aster,Crest Cooling 374,7865.35,5424.72
+P0375,Appliances,Cooling,Zenith,Zenith Cooling 375,9550.37,5202.58
+P0376,Appliances,Small Appliances,Vertex,Orbit Small Appliances 376,8524.09,5138.02
+P0377,Appliances,Small Appliances,Vertex,Zenith Small Appliances 377,7250.66,3867.28
+P0378,Appliances,Small Appliances,Zenith,Nexa Small Appliances 378,3356.66,2432.71
+P0379,Appliances,Small Appliances,Orbit,Vertex Small Appliances 379,3846.56,2416.92
+P0380,Appliances,Small Appliances,Nova,Orbit Small Appliances 380,10741.1,7823.4
+P0381,Appliances,Small Appliances,Prime,Crest Small Appliances 381,4935.98,2751.4
+P0382,Appliances,Small Appliances,Vertex,Prime Small Appliances 382,9160.53,5129.13
+P0383,Appliances,Small Appliances,Nova,Aster Small Appliances 383,3524.95,1881.37
+P0384,Appliances,Small Appliances,Aster,Aster Small Appliances 384,3924.87,2831.41
+P0385,Appliances,Small Appliances,Vertex,Nova Small Appliances 385,4870.41,3574.94
+P0386,Appliances,Small Appliances,Vertex,Nexa Small Appliances 386,4928.3,3665.71
+P0387,Appliances,Small Appliances,Aster,Aster Small Appliances 387,4885.96,3581.37
+P0388,Appliances,Small Appliances,Prime,Vertex Small Appliances 388,5106.56,3634.99
+P0389,Appliances,Small Appliances,Prime,Nexa Small Appliances 389,5592.92,3641.47
+P0390,Appliances,Small Appliances,Orbit,Nova Small Appliances 390,11919.86,7338.52
+P0391,Appliances,Small Appliances,Crest,Aster Small Appliances 391,4307.34,3081.42
+P0392,Appliances,Small Appliances,Nova,Nova Small Appliances 392,6804.86,3850.43
+P0393,Appliances,Small Appliances,Zenith,Crest Small Appliances 393,8743.72,5452.69
+P0394,Appliances,Small Appliances,Nova,Orbit Small Appliances 394,6217.94,4289.88
+P0395,Appliances,Small Appliances,Crest,Crest Small Appliances 395,5780.7,4321.2
+P0396,Appliances,Small Appliances,Prime,Nova Small Appliances 396,1825.5,1040.53
+P0397,Appliances,Small Appliances,Vertex,Zenith Small Appliances 397,4670.57,2779.74
+P0398,Appliances,Small Appliances,Orbit,Nexa Small Appliances 398,3530.46,2341.53
+P0399,Appliances,Small Appliances,Prime,Aster Small Appliances 399,12373.19,6519.56
+P0400,Appliances,Small Appliances,Prime,Vertex Small Appliances 400,3279.22,2119.72
